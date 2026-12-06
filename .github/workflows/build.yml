@@ -7,6 +7,10 @@ on:
     branches:
       - main
 
+concurrency:
+  group: android-build
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -27,10 +31,11 @@ jobs:
           gradle-version: '8.9'
 
       - name: Build APK
-        run: gradle assembleDebug
+        run: gradle assembleDebug --no-daemon --max-workers=2 --retry 3
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: All-Video-Download-APK
           path: app/build/outputs/apk/debug/app-debug.apk
+          
