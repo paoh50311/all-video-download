@@ -2,12 +2,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <style name="AppTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
-        <item name="colorPrimary">#1677FF</item>
-        <item name="colorPrimaryDark">#080D18</item>
-        <item name="colorAccent">#00D4FF</item>
-        <item name="android:fontFamily">sans</item>
-        <item name="android:statusBarColor">#080D18</item>
-        <item name="android:navigationBarColor">#080D18</item>
-        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorPrimary">#121212</item>
+        <item name="colorPrimaryDark">#000000</item>
+        <item name="colorAccent">#00E5FF</item>
     </style>
 </resources>
